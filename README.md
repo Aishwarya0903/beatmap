@@ -231,6 +231,4 @@ The frontend proxies `/api/*` to the backend via Next.js rewrites — no CORS is
 
 ---
 
-## License
 
-MIT
